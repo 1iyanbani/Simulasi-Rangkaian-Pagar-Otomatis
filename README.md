@@ -5,7 +5,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Simulasi Pagar Otomatis DOL 3 Fasa</title>
+<title>Simulasi Pagar Otomatis</title>
 
 <style>
 :root {
